@@ -5,5 +5,5 @@ Team Dysfunctional: Stephane Aroca-Ouellette, Derek Mease, Ivane Gamkrelidze, an
 
 This Wiki documents the team project for CSCI 5828.
 
-* Project overview
-* Iteration planning
+* [[Project overview]]
+* [[Iteration planning]]
