@@ -25,7 +25,7 @@ Heroku
 - [Stack and technologies](#what_technologies_are_you_using?)
 - Pipeline (see below)
 
-![](pipeline.png)
+![](https://github.com/ivanegam/5828_Project/blob/main/pipeline.png?raw=true)
 
 
 ## What processes are you using to coordinate your team?
