@@ -20,7 +20,7 @@ The core goal of our project is to compile information relating to the COVID-19 
 We are deploying our system to Heroku.
 
 ## What design decisions have you made?
-- [Stack and technologies](#What_technologies_are_you_using?)
+- [Stack and technologies](#what-technologies-are-you-using)
 - Pipeline (see below)
 
 <img src="https://github.com/ivanegam/5828_Project/blob/main/pipeline.svg" alt="Project pipeline" width="800"/>
