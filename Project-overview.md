@@ -4,7 +4,7 @@
 The core goal of our project is to compile information relating to the COVID-19 vaccination effort. This includes showing objective metrics including case counts and vaccination counts, as well as subjective metrics about the human perception of the current situation. The latter is covered by analyzing Twitter data to count frequencies of specific hashtags most associated hashtags to those hashtags, and ideally a sentiment analysis of those tweets.
 
 ## What technologies are you using?
-- **Project planning:** Trello, Burndown for Trello
+- **Project planning:** Trello
 - **Language:** Elixir
 - **Build tool:** Mix
 - **Testing:** ExUnit
