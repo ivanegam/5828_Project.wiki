@@ -11,9 +11,9 @@ The core goal of our project is to compile information relating to the COVID-19 
 - **Frameworks:** Phoenix
 - **Data persistence:** Ecto, PostgreSQL
 - **Messaging:** Phoenix
-- **Production:** TDB
+- **Production:** Heroku
 - **Continuous integration:** GitHub and Heroku
-- **Monitoring:** Pheonix's LiveDashboard
+- **Monitoring:** Phoenix's LiveDashboard
 - **Continuous delivery:** GitHub and Heroku
 
 ## How are you deploying your system?
