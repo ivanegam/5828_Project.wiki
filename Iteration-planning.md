@@ -6,10 +6,25 @@ We used Trello to assign points to each task by difficulty (which are then rolle
 
 | Iteration | Velocity, planned | Velocity, actual | Burndown chart
 | --- | --- | --- | --- |
-| W10 | 16.5 | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1157735885&format=interactive) |
-| W11 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2061328963&format=interactive) |
-| W12 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=89107706&format=interactive) |
-| W13 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2053175421&format=interactive) |
+| W10 | 16.5 | | [Click here](#iteration-1) |
+| W11 | | | [Click here](#iteration-2) |
+| W12 | | | [Click here](#iteration-3) |
+| W13 | | | [Click here](#iteration-4) |
+| **Project** | | | [Click here](#project) |
 
+## Burndown charts
 
-**For the burndown chart for the project overall, please click [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1356415913&format=interactive).**
+### Iteration 1
+![Iteration 1 burndown](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1157735885&amp;format=image)
+
+### Iteration 2
+![Iteration 1 burndown](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2061328963&amp;format=image)
+
+### Iteration 3
+![Iteration 1 burndown](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=89107706&amp;format=image)
+
+### Iteration 4
+![Iteration 1 burndown](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2053175421&amp;format=image)
+
+### Project
+![Project burndown](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1356415913&amp;format=image)
