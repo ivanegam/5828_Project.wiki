@@ -10,6 +10,4 @@ We used Trello to assign points to each task by difficulty (which are then rolle
 | W11 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2061328963&format=interactive) |
 | W12 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=89107706&format=interactive) |
 | W13 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2053175421&format=interactive) |
-
-
-**For the burndown chart for the project overall, please click [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1356415913&format=interactive).**
+| **Project** | **-** | **-** | [**Click here**](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1356415913&format=interactive) |
