@@ -1,6 +1,6 @@
 # Iteration planning
 
-We are in W10 of of the course and the final assignment is due in W14. Therefore, we will complete our work in four weekly iterations.
+Iteration planning began in W10 of the course and the final assignment is due in W14. Therefore, we plan to complete our work in four weekly iterations.
 
 We used Trello to assign points to each task by difficulty. Given the tasks assigned in iteration W10 to each team member, we estimated our initial velocity at 20 points.
 
