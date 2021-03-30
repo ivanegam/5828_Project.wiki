@@ -6,8 +6,8 @@ We used Trello to assign points to each task by difficulty. Given the tasks assi
 
 | Iteration | Velocity, planned | Velocity, actual | Burndown chart
 | --- | --- | --- | --- |
-| W10 | 21 | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1157735885&format=interactive) |
-| W11 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2061328963&format=interactive) |
+| W10 | 21 | 18 | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1157735885&format=interactive) |
+| W11 | 18 | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2061328963&format=interactive) |
 | W12 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=89107706&format=interactive) |
 | W13 | | | [Click here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=2053175421&format=interactive) |
 | **Project** | **–** | **–** | [**Click here**](https://docs.google.com/spreadsheets/d/e/2PACX-1vQxVQQnjdGY3z3SjzrFu7Z2EoLF5zgVhzRcKyJPqWdmwQ_2dKzsX6Q9AUtbAypal1R8xjAJYuLGBmZL/pubchart?oid=1356415913&format=interactive) |
