@@ -15,8 +15,10 @@ In developing our project, we have developed several tests, outlined below. For 
     * A test mock for the HTTP client that tests whether `"process_covid_vaccines processes the values"`
 
 * `apps`/`covid_cases`/`test`/[`covid_cases_test.exs`](https://github.com/ivanegam/5828_Project/blob/test_mocks/apps/covid_cases/test/covid_cases_test.exs)
-    * A test mock for the remote CSV fetcher the Tess whether `"process_covid_cases processes the values"`
+    * A test mock for the remote CSV fetcher the test whether `"process_covid_cases processes the values"`
 
 All tests can be invoking application's root folder:
 
 ``` mix test```
+
+Currently, all the tests are passing. As we continue to develop the project, we will be adding further tests as appropriate.
