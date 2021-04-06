@@ -1,7 +1,7 @@
 # Project overview
 
 ## What is your project all about? What are you trying to achieve?
-The core goal of our project is to compile information relating to the COVID-19 vaccination effort. This includes showing objective metrics including case counts and vaccination counts, as well as subjective metrics about the human perception of the current situation. The latter is covered by analyzing Twitter data to count frequencies of specific hashtags most associated hashtags to those hashtags, and ideally a sentiment analysis of those tweets.
+The core goal of our project is to compile information relating to the ongoing COVID-19 pandemic and vaccination effort. This includes showing objective metrics including case counts and vaccination counts in the United States, as well as subjective metrics about the human perception of the current situation in the Denver–Boulder–Colorado Springs–Fort Collins area. The latter is covered by counting tweets with COVID-19-related terms, and by analyzing tweet data to retrieve hashtags most frequently associated with tweets containing these terms.
 
 ## What technologies are you using?
 - **Project planning:** Trello
@@ -28,6 +28,7 @@ We are deploying our system to Heroku.
 ## What processes are you using to coordinate your team?
 - Slack for communication
 - Trello for user stories, epics/labels, and tasks
+- Google Sheets for burndown charts
 - Weekly Zoom meeting for project coordination
 
 ## How is work distributed across the team? Who is doing what for each iteration?
