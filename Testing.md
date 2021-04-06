@@ -1,4 +1,4 @@
-In developing our project, we have developed several tests, outlined below. For functions handling external resources, we developed test mocks to avoid repeated calls to APIs and hosted CSV files.
+In developing our project, we have designed several tests, outlined below. For functions handling external resources, we developed test mocks to avoid repeated calls to APIs and hosted CSV files.
 
 * `apps`/`data`/`test`/[`data_tweet_test.exs`](https://github.com/ivanegam/5828_Project/blob/main/apps/covid_daily_tweets/test/covid_daily_tweets_test.exs)
     * Unit test to `"insert and retrieve a tweet"` in the database
