@@ -7,3 +7,4 @@ This Wiki documents the team project for CSCI 5828.
 
 * [[Project overview]]
 * [[Iteration planning]]
+* [[Testing]]
