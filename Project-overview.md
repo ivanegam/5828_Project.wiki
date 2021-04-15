@@ -1,7 +1,7 @@
 # Project overview
 
 ## What is your project all about? What are you trying to achieve?
-The core goal of our project is to compile information relating to the ongoing COVID-19 pandemic and vaccination effort. This includes showing objective metrics including case counts and vaccination counts in the United States, as well as subjective metrics about the human perception of the current situation in the Denver–Boulder–Colorado Springs–Fort Collins area. The latter is covered by counting tweets with COVID-19-related terms, and by analyzing tweet data to retrieve hashtags most frequently associated with tweets containing these terms.
+The core goal of our project is to compile information relating to the ongoing COVID-19 pandemic and vaccination effort. This includes showing objective metrics including daily case and vaccination counts in the United States, as well as subjective metrics about the human perception of the current situation in the Denver–Boulder–Colorado Springs–Fort Collins area. The latter is covered by counting tweets with COVID-19- and vaccine-related terms ("covid" and "vaccine"), and by analyzing tweet data to retrieve hashtags most frequently associated with tweets containing these terms. Additionally, a sentiment analysis using [AFINN-165 (list of English words rated for valence)](https://github.com/words/afinn-165) is performed on the tweet contents.
 
 ## What technologies are you using?
 - **Project planning:** Trello
