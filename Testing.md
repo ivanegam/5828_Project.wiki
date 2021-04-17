@@ -17,8 +17,13 @@ In developing our project, we have designed several tests, outlined below. For f
 * `apps`/`covid_vaccines`/`test`/[`covid_vaccines_text.exs`](https://github.com/ivanegam/5828_Project/blob/test_mocks/apps/covid_vaccines/test/covid_vaccines_test.exs)
     * A test mock for the remote CSV fetcher that checks whether `"process_covid_vaccines processes the values"` from the Our World in Data dataset (live implementation of the remote CSV fetcher in [`covid_vaccines.exs`](https://github.com/ivanegam/5828_Project/blob/test_mocks/apps/covid_vaccines/lib/covid_vaccines.ex))
 
-All tests can be invoking application's root folder:
+All tests can be invoked from the application's root folder:
 
 ``` mix test```
 
 Currently, all the tests are passing. As we continue to develop the project, we will be adding further tests as appropriate.
+
+## Acceptance Tests
+To run acceptance tests:
+1. [Download the latest ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/) and start it. **Important:** The ChromeDriver version must match the version of Chrome installed on your system. Update Chrome on the local system if necessary.
+1. All acceptance tests can be invoked from application's root folder with `mix test.acceptance`.
