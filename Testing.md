@@ -24,7 +24,7 @@ All tests can be invoked from the application's root folder:
 Currently, all the tests are passing. As we continue to develop the project, we will be adding further tests as appropriate.
 
 ## Acceptance Tests
-* `apps`/`covid_tweets_web`/`test`/`covid_tweets_web`/`acceptance`/[`acceptance_test.exs`]
+* `apps`/`covid_tweets_web`/`test`/`covid_tweets_web`/`acceptance`/[`acceptance_test.exs`](https://github.com/ivanegam/5828_Project/blob/main/apps/covid_tweets_web/test/covid_tweets_web/acceptance/acceptance_test.exs)
 
 To run acceptance tests:
 1. [Download the latest ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/) and start it. **Important:** The ChromeDriver version must match the version of Chrome installed on your system. Update Chrome on the local system if necessary.
