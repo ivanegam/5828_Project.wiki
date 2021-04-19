@@ -37,8 +37,8 @@ Unit, integration, and acceptance tests used in our project are outlined below.
     * A test mock for the HTTP client that checks whether `"process_covid_cases processes the values"` from the Data.CDC.gov API (live implementation of the HTTP client in [`covid_cases.ex`](https://github.com/ivanegam/5828_Project/blob/test_mocks/apps/covid_cases/lib/covid_cases.ex))
 
 * `apps`/`data`/`test`/[`data_daily_count_test.exs`](https://github.com/ivanegam/5828_Project/blob/main/apps/data/test/data_daily_count_test.exs)
-    * Integration test to successfully retrieve real COVID-19 vaccine data and "insert real COVID-19 vaccine data" in the database
-    * Integration test to successfully retrieve real COVID-19 case data and "insert real COVID-19 case data" in the database
+    * Integration test to successfully retrieve real COVID-19 vaccine data and `"insert real COVID-19 vaccine data"` in the database
+    * Integration test to successfully retrieve real COVID-19 case data and `"insert real COVID-19 case data"` in the database
 
 **All unit and integration tests can be invoked from the application's root folder with**
 
