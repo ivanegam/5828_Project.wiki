@@ -3,3 +3,7 @@ As of iteration W12, we made small adjustments to the original requirements of t
 We updated the project [[pipeline|Project overview#what-design-decisions-have-you-made]] to better match the current application architecture, and removed Python as an intermediary for data cleaning/analysis.
 
 Given our remaining backlog, we are on track towards our final deliverable.
+
+---
+
+As of W14, we completed all our tasks and presented the project.
